@@ -1,0 +1,7 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "shaun.copy-block",
+	"version": "0.1.0",
+	"title": "Copy block",
+	"description": "Right-click a table or block quote in a transcript to copy it as Markdown."
+}
