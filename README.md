@@ -3,6 +3,7 @@
 My [Pi Roam](https://www.npmjs.com/package/@earendil-works/pi-roam) plugins, one folder each.
 
 - [copy-block](copy-block/README.md): right-click a table or block quote in a transcript to copy it as Markdown.
+- [mobile-sign-in](mobile-sign-in/README.md): paste a device link in the signed-out Home Screen app.
 
 ## Install
 

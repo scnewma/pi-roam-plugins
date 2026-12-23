@@ -5,7 +5,8 @@
 	"type": "module",
 	"chord": {
 		"plugins": [
-			"copy-block"
+			"copy-block",
+			"mobile-sign-in"
 		]
 	},
 	"engines": {
