@@ -6,6 +6,7 @@
 	"chord": {
 		"plugins": [
 			"copy-block",
+			"codex-usage",
 			"mobile-sign-in"
 		]
 	},
